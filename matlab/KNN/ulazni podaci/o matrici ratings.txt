@@ -1,0 +1,2 @@
+ratings --> MovieLens rating- ulazni podaci za validaciju
+ algoritma

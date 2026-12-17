@@ -1,0 +1,5 @@
+lista indeksiparova je potrebna za algoritam odlucivanja o
+slaganju i potrebno je da se uveze kao tip promjenljive u
+u matlabu cell array
+Konacnu Matricu Namirnica uvozimo naravno kao matricu 
+ 

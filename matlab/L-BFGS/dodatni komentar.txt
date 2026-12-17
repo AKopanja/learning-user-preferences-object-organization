@@ -1,0 +1,4 @@
+skripta F1 je glavna funkcija u kojoj se desava optimizacija
+parametara kao i preporuka samih ocjena 
+
+skripte extractParameters i objectiveFcn se pozivaju u glavnoj
