@@ -25,7 +25,7 @@ and `NaN` if the pair was never offered to that user. Pool of 25 items → C(25,
 | observed cells | 3 082 (54.1 %), i.e. 45.9 % missing |
 | observed per user | 105 – 225 (median 154) |
 | observed per pair | 4 – 15 users (median 10) |
-| observed values | 13 distinct fractions in [0, 1]; mean 0.113; 46.9 % exactly 0, 5.2 % exactly 1 |
+| observed values | 13 distinct fractions in [0, 1]; mean 0.113; 86.8 % exactly 0, 9.7 % exactly 1 |
 
 The target is heavily **zero-inflated**: most item pairs are almost never put together.
 
